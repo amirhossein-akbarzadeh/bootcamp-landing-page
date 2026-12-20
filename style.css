@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFFFFF;
+    font-family: Vazirmatn, sans-serif;
+}
+
+
+.hero {
+    text-align: center;
+}
+
+.hero-title h1 {
+    font-size: 28px;
+    color: #8A6EF8;
+    font-weight: 700;
+    margin-top: 80px;
+}
+.hero-title p {
+    font-size: 15px;
+    color:#282828;
+    font-weight: 400;
+    margin-top: 20px;
+}
+
+.hero-image  {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.hero-image img {
+    display: block;
+    height: auto;
+    max-width: 100%;
+    margin-bottom: 25px;
+}
+.hero a {
+    min-width: 204px;
+    min-height: 42px;
+    background-color:#8A6EF8;
+    padding: 10px 38px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    text-decoration: none;
+    color:#FFFFFF;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero a:hover {
+    cursor: pointer;
+}
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #FFFFFF;
+}
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    border: 1px dashed  #6308FD33;
+    padding: 12px 15px;
+    margin-top: 20px;
+    gap: 6px;
+    overflow-x: auto;
+}
+.navbar li {
+    list-style-type: none;
+    flex-shrink: 0;
+}
+.navbar a {
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 400;
+    color:#282828;
+    white-space: nowrap;
+    padding: 5px 4px;
+}
+.navbar .is-active {
+    color: #7C3AED;
+    font-size: 16px;
+    font-weight: 500;
+    border-bottom: 3px solid  #7C3AED ;
+}
+
+.about-bootcamp {
+    scroll-margin-top: 50px;
+}
