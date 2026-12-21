@@ -57,7 +57,7 @@ body {
 }
 .navbar {
     position: sticky;
-    top: 0;
+    top: 5px;
     z-index: 10;
     background-color: #FFFFFF;
 }
@@ -91,4 +91,88 @@ body {
 
 .about-bootcamp {
     scroll-margin-top: 50px;
+}
+#register {
+    scroll-margin-top: 50px;
+}
+
+.price-card h2 {
+    display: none;
+}
+.cta-desktop {
+    display: none;
+}
+.intro-desktop {
+     display: none;
+}
+.price-card {
+    width: 100%;
+    max-width: 430px;
+    background-color: #FFFFFF;
+    height: 74px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px auto;
+    box-shadow: 1px 0px 4px 0px #00000029;
+    padding: 10px 20px;
+    position: sticky;
+    top: 70px;
+    z-index: 9;
+}
+
+.price-card .cta-mobile {
+    min-width: 112px;
+    height: 36px;
+    background-color:#8A6EF8;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    padding: 8px 23px;
+    border-radius: 10px;
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 13px;
+}
+.price-card a {
+    text-decoration: none;
+}
+
+.price-info {
+    padding: 10px;
+    display: flex; 
+    flex-direction: column;
+     gap: 6px;
+}
+.price-info del {
+    color:#00000059;
+    font-weight: 600;
+}
+.price-info p {
+    color:#00000099;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+ .price-card .price-discount {
+    color: #282828;
+    font-weight: 600;
+}
+ .price-card .price-discount span {
+    color: #6308FD;
+ }
+ .price-info p,
+.price-card .price-discount {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+}
+.intro-content {
+    min-width: 335px;
+}
+.intro-content h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color:#282828;
 }
