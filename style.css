@@ -3,9 +3,15 @@
     padding: 0;
     box-sizing: border-box;
 }
+:root {
+    --primary-color: #8A6EF8;
+    --text-color: #282828;
+    --white: #FFFFFF;
+}
 
 body {
-    background-color: #FFFFFF;
+    background-color: var(--white);
+    color: var(--text-color);
     font-family: Vazirmatn, sans-serif;
 }
 
@@ -16,13 +22,13 @@ body {
 
 .hero-title h1 {
     font-size: 28px;
-    color: #8A6EF8;
+    color:var(--primary-color);
     font-weight: 700;
     margin-top: 80px;
 }
 .hero-title p {
     font-size: 15px;
-    color:#282828;
+    color: var(--text-color);
     font-weight: 400;
     margin-top: 20px;
 }
@@ -41,34 +47,34 @@ body {
 .hero a {
     min-width: 204px;
     min-height: 42px;
-    background-color:#8A6EF8;
+    background-color:var(--primary-color);
     padding: 10px 38px;
     border-radius: 10px;
     font-size: 16px;
     font-weight: 700;
     text-decoration: none;
-    color:#FFFFFF;
+    color:var(--white);
     display: inline-flex;
     justify-content: center;
     align-items: center;
 }
-.hero a:hover {
-    cursor: pointer;
-}
 .navbar {
+    width: 100%;
+    min-width: 0;
     position: sticky;
     top: 5px;
     z-index: 10;
-    background-color: #FFFFFF;
 }
 .navbar ul {
-    display: flex;
-    justify-content: center;
+    background-color: var(--white);
     border: 1px dashed  #6308FD33;
+    display: flex;
+    justify-content: flex-start;
     padding: 12px 15px;
     margin-top: 20px;
     gap: 6px;
     overflow-x: auto;
+    scrollbar-width: thin;
 }
 .navbar li {
     list-style-type: none;
@@ -78,7 +84,7 @@ body {
     text-decoration: none;
     font-size: 15px;
     font-weight: 400;
-    color:#282828;
+    color:var(--text-color);
     white-space: nowrap;
     padding: 5px 4px;
 }
@@ -89,8 +95,8 @@ body {
     border-bottom: 3px solid  #7C3AED ;
 }
 
-.about-bootcamp {
-    scroll-margin-top: 50px;
+#intro {
+    scroll-margin-top: 80px;
 }
 #register {
     scroll-margin-top: 50px;
@@ -108,8 +114,9 @@ body {
 .price-card {
     width: 100%;
     max-width: 430px;
-    background-color: #FFFFFF;
-    height: 74px;
+    background-color: var(--white);
+    min-height: 74px;
+    height: auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -124,14 +131,14 @@ body {
 .price-card .cta-mobile {
     min-width: 112px;
     height: 36px;
-    background-color:#8A6EF8;
+    background-color:var(--primary-color);
     display: inline-flex;
     align-items: center;
     justify-content: center;
     white-space: nowrap;
     padding: 8px 23px;
     border-radius: 10px;
-    color: #FFFFFF;
+    color: var(--white);
     font-weight: 700;
     font-size: 13px;
 }
@@ -156,7 +163,7 @@ body {
 }
 
  .price-card .price-discount {
-    color: #282828;
+    color: var(--text-color);
     font-weight: 600;
 }
  .price-card .price-discount span {
@@ -169,10 +176,426 @@ body {
     gap: 16px;
 }
 .intro-content {
-    min-width: 335px;
+    width: 100%;
+    min-width: 0;
+    padding: 20px;
+    margin-top: -100px;
 }
 .intro-content h2 {
     font-size: 20px;
     font-weight: 700;
-    color:#282828;
+    color:var(--text-color);
+}
+
+.about-bootcamp h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-color);
+    margin-bottom: 10px ;
+}
+
+.about-bootcamp .intro-mobile {
+    text-align: justify;
+    font-size: 15px;
+    font-weight: 400;
+    color: var(--text-color);
+}
+
+.bootcamp-features h2 {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 700;
+    color:var(--text-color);
+}
+.bootcamp-features span {
+    color:var(--primary-color);
+}
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 10px;
+    padding: 10px;
+}
+
+.feature-card {
+    min-height: 173px;
+    min-width: 0;
+    border-radius: 16px;
+    padding: 10px;
+    box-shadow: 0px 0px 22px 10px #E4A4FF29;
+}
+.feature-card h3 {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--text-color);
+    margin-bottom: 5px;
+}
+.feature-card p {
+    font-size: 10px;
+    font-weight: 300;
+    color: var(--text-color);
+    text-align: justify;
+    line-height: 1.7;
+}
+.bootcamp-features {
+    scroll-margin-top: 90px;
+}
+.bootcamp-overview {
+    grid-column: 1;
+    position: relative;
+}
+.bootcamp-overview #line-dsktp {
+    display: none;
+}
+.bootcamp-overview h2 {
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 20px;
+}
+.bootcamp-overview span {
+    color: var(--primary-color);
+}
+.bootcamp-overview #line {
+    position: absolute;
+    top: 100px;
+    left: 50px;
+}
+.overview-roadmap {
+    margin-top: 100px;
+}
+.overview-card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+}
+
+.overview-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.overview-card h3 {
+    font-size: 16px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.overview-card p {
+    font-size: 11px;
+    font-weight: 300;
+    line-height: 1.7;
+    text-align: center;
+    color: var(--text-color);
+    padding: 5px 10px;
+}
+#html-css {
+    position: absolute;
+    top: 80px;
+    left: 70px;
+}
+#js {
+    position: absolute;
+    top: 250px;
+    left: 25px;
+}
+#git-github {
+    position: absolute;
+    top: 400px;
+    left: 80px;
+}
+#react {
+    position: absolute;
+    top: 530px;
+    left: 30px;
+}
+#next {
+    position: absolute;
+    top: 700px;
+    left: 70px;
+}
+#html-css h3 {
+    color: #E26715;
+}
+#js h3 {
+    color:#E7C407;
+}
+#git-github h3 {
+    color:#E23C16;
+}
+#react h3 {
+    color: #167CCE;
+}
+#next h3 {
+    color: var(--text-color);
+}
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    .features-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .navbar ul {
+        justify-content: center;
+    }
+
+}
+@media (min-width: 1025px) {
+    .hero {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto;
+        align-content: center;
+        gap: 20px 48px;
+        text-align: right;
+        max-width: 1200px;
+        margin: 20px auto;
+        padding-inline: 24px;
+    }
+
+    .hero-title {
+        grid-column: 1;
+        align-self: end;
+    }
+
+    .hero-title h1 {
+        margin-top: 0;
+        font-size: 42px;
+        font-weight: 700;
+        line-height: 1.4;
+    }
+
+    .hero-title p {
+        font-size: 26px;
+        margin-top: 16px;
+    }
+
+    .hero-image {
+        grid-column: 2;
+        grid-row: 1 / -1;
+        justify-self: end;
+        align-self: center;
+        margin-top: 0;
+    }
+
+    .hero-image img {
+        width: 377px;
+        height: 377px;
+        object-fit: cover;
+        margin-bottom: 0;
+    }
+
+    .hero a {
+        grid-column: 1;
+        justify-self: start;
+        align-self: start;
+        margin-top: 0;
+        width: 257px;
+        height: 56px;
+        font-size: 20px;
+    }
+    main {
+        display: grid; 
+        grid-template-columns: minmax(0, 1fr) 360px; 
+        align-items: start; 
+        gap: 24px 24px;
+        max-width: 1200px; 
+        margin: 40px auto; 
+        padding-inline: 24px;
+    }
+    .navbar,
+    .about-bootcamp,
+    .bootcamp-features {
+    grid-column: 1;
+    min-width: 0;
+}
+    .navbar ul {
+        border-radius: 20px;
+        justify-content: space-between;
+    }
+    .price-card {
+        grid-column: 2;
+        grid-row: 1 / -1;
+        position: sticky;
+        top: 24px;
+        margin: 15px 0 0 0;
+        width: 100%;
+        max-width: 353px;
+        height: auto;
+        min-height: 274px;
+        padding: 24px;
+        gap: 16px;
+        border-radius: 20px;
+        box-shadow: 0px 0px 53px 37px #E6DDEC40;    
+        display: grid;
+        justify-content: center;
+        text-align: center;
+    }
+    .price-card h2 {
+        display: inline-block;
+        font-size: 20px;
+        font-weight: 700;
+        color:var(--text-color);
+    }
+    .price-card .cta-mobile {
+        display: none;
+    }
+    .price-card .cta-desktop{
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        max-width: 312px;
+        min-height: 44px;
+        background-color:var(--primary-color);
+        border-radius: 10px;
+        padding: 8px 24px;
+        box-shadow: 0px 0px 5.9px 0px #6308FD80 inset;
+        color:var(--white);
+        font-size: 18px;
+        font-weight: 700;
+}
+    .intro-mobile {
+        display: none;
+    }
+    .intro-content h2 {
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--text-color);
+    }
+    .intro-desktop {
+        display: block;
+        text-align: justify;
+        font-size: 20px;
+        font-weight: 400;
+        color: var(--text-color);
+    }
+    .intro-content {
+        margin-top: -220px;
+        padding-inline: 0;
+        margin-inline: 0;
+    }
+    .bootcamp-features h2 {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+    .features-grid{
+        grid-template-columns: repeat(4,minmax(0,1fr));
+        padding: 14px 12px;
+        margin: 24px 0 0 0 ;
+        padding-inline: 0;
+        margin-inline: 0;
+    }
+    .feature-card h3 {
+        font-size: 14px;
+    }
+    .feature-card p {
+        font-size: 13px;
+        font-weight: 400;
+        text-align: right;
+        line-height: 1.7;
+    }
+    .feature-card {
+    min-width: 0 ;
+    min-height: 190px;
+    padding: 20px 16px;
+}
+.feature-card img {
+    width: 50px ;
+    height: 50px ;
+    margin-bottom: 5px;
+}
+.bootcamp-overview #line {
+    display: none;
+    
+}
+.bootcamp-overview {
+    width: 100%;
+    max-width: 850px;
+    min-height: 450px;
+    border-radius: 20px;
+    padding: 5px;
+    background-color: var(--white);
+    box-shadow: 0px 0px 10px 0px #00000014;
+}
+.bootcamp-overview #line-dsktp {
+    display: block;
+    position: absolute;
+    width: 90%;
+    height: auto;
+    top: 150px;
+    left: 5%;
+    z-index: 0;
+    pointer-events: none;
+}
+.overview-roadmap {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    align-items: start;
+    gap: 5px;
+    margin-top: 40px;
+    padding: 40px 15px;
+}
+.overview-card {
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 5px;
+    width: 100%;
+    text-align: center;
+    z-index: 1;
+}
+.card-icon img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+}
+.overview-content {
+    align-items: center;
+    width: 100%;
+}
+
+.overview-card h3 {
+    font-size: 16px;
+    text-align: center;
+}
+
+.overview-card p {
+    font-size: 12px;
+    font-weight: 300;
+    text-align: center;
+    padding: 5px;
+}
+#html-css,
+#js,
+#git-github,
+#react,
+#next {
+    position: relative;
+    top: auto;
+    left: auto;
+}
+#html-css {
+   top: 50px;
+   right: -22px;
+}
+
+#js {
+    top: 0;
+    right: -10px;
+}
+
+#git-github {
+    top: 60px
+}
+
+#react {
+    top: 0;
+}
+
+#next {
+    top: 50px;
+    left: -20px;
+}
+
 }
